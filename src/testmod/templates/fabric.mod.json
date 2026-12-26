@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}-testmod",
+  "version": "${mod_version}",
+  "name": "${mod_name} Testmod",
+  "description": "Test mod for ${mod_name}",
+  "license": "${mod_license_spdx}",
+  "environment": "*",
+  "accessWidener": "launchpad-testmod.classtweaker",
+  "entrypoints": {
+    "main": [
+      "org.sinytra.launchpad.testmod.CommonMain"
+    ],
+    "preLaunch": [
+      "org.sinytra.launchpad.testmod.PrelaunchMain"
+    ]
+  },
+  "authors": [
+    "Sinytra"
+  ],
+  "depends": {
+    "java": ">=25",
+    "fabricloader": ">=0.18",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "launchpad-testmod.mixins.json"
+  ],
+  "provides": ["not_examplemod"],
+  "custom": {
+    "launchpad:compatible": true,
+    "launchpad:overrides": {
+      "provides": ["examplemod"]
+    }
+  }
+}

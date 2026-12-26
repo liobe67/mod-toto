@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "package": "org.sinytra.launchpad.game.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "org.sinytra.launchpad.game.LaunchpadMixinPlugin",
+  "mixins": [
+    "launch.DatagenModLoaderMixin",
+    "registries.BlockCallbacksMixin",
+    "registries.ByteBufCodecsMixin",
+    "registries.ItemTooltipHandlerMixin",
+    "registries.RegistryManagerMixin"
+  ],
+  "client": [
+    "launch.MinecraftMixin"
+  ],
+  "server": [
+    "launch.ServerModLoaderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
